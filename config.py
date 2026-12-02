@@ -1,0 +1,17 @@
+import os
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+DATA_DIR = os.path.join(BASE_DIR, "data")
+
+DATABASE = os.path.join(DATA_DIR, "reservas.db")
+
+TITULO_SISTEMA = "SISTEMA DE RESERVAS DE ESPACIOS"
+
+ANCHO_PANTALLA = 80
+
+# ===== INICIO PARCIAL - CONFIGURACIÓN AS/400 =====
+SISTEMA_AS400 = "IBM AS/400 - UCAD"
+SUBSISTEMA_AS400 = "QINTER"
+USUARIO_AS400 = "ESTUDIANTE"
+# ===== FIN PARCIAL - CONFIGURACIÓN AS/400 =====
